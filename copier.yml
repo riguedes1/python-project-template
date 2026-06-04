@@ -1,7 +1,7 @@
 project_name:
   type: str
   help: Project name
-  default: ballers
+  default: my_project
 
 description:
   type: str
