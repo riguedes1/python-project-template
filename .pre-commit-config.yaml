@@ -5,6 +5,7 @@ repos:
         name: uv-lock
         entry: uv lock
         language: system
+        pass_filenames: false
         always_run: true
 
       - id: ruff-format
@@ -13,6 +14,7 @@ repos:
         language: system
         pass_filenames: true
         always_run: true
+        types: [python]
 
       - id: ruff-lint
         name: ruff-lint
@@ -20,6 +22,7 @@ repos:
         language: system
         pass_filenames: true
         always_run: true
+        types: [python]
 
       - id: ty
         name: ty
@@ -27,6 +30,7 @@ repos:
         language: system
         pass_filenames: true
         always_run: true
+        types: [python]
 
       - id: commitizen-check
         name: commitizen-check
