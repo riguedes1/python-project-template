@@ -1,0 +1,14 @@
+project_name:
+  type: str
+  help: Project name
+  default: ballers
+
+description:
+  type: str
+  help: Project description
+  default: Add your description here
+
+python_version:
+  type: str
+  help: Python version
+  default: "3.14"
