@@ -12,3 +12,7 @@ python_version:
   type: str
   help: Python version
   default: "3.14"
+
+_exclude:
+  - ./README.md
+  - copier.yml

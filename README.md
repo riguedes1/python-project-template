@@ -9,7 +9,7 @@ uv tool install copier
 Generate a new project:
 
 ```bash
-copier copy /home/riguedes/projects/python-project-template /path/to/new-project
+copier copy --vcs-ref=HEAD /.../python-project-template /path/to/new-project
 ```
 
 From the generated project directory, install dependencies:
@@ -34,3 +34,5 @@ uv run ruff check .
 uv run ty check
 uv run pre-commit run --all-files
 ```
+
+Generated projects receive their own `README.md` from `README.md.jinja`. The template repository keeps this `README.md` as usage documentation for the template itself.
